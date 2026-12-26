@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>MicroPay 播客商店</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="static-data.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="#shop"><span aria-hidden="true">M</span>MicroPay</a>
+      <nav><a href="#shop">发现播客</a><a href="#mine">我的播客</a><a href="#channel">支付通道</a><a href="#seller">商家中心</a><a href="#ledger">合约实验室</a></nav>
+      <span class="offline"><i></i>本地链 <select id="user" aria-label="听众"><option>Alice</option><option>Lin</option><option>Sam</option></select></span>
+    </div>
+  </header>
+  <main class="wrap">
+    <section id="shop" class="view">      <div class="masthead">
+        <div class="intro">
+          <p class="eyebrow">THE MICROPAY PODCAST</p>
+          <h1 id="shop-title">Bob 的<br>区块链播客</h1>
+          <p>从第一笔付款到最后一次结算，跟着小艾走一遍。</p>
+          <a class="jump" href="#episodes">浏览节目 <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="sleeve" aria-hidden="true">
+          <div class="sleeve-top"><span>MicroPay<br>Audio Series</span><span>VOL. 01</span></div>
+          <div class="disc"><div class="disc-label"><b>MP</b><i></i></div></div>
+          <div class="sleeve-bottom"><span>BLOCKCHAIN<br>&amp; DIGITAL MONEY</span><span>⟶</span></div>
+        </div>
+      </div>
+      <div class="bar" id="shows"></div>
+      <section id="episodes" class="shop-grid">
+       <div><div class="section-title"><h2 id="list-title">节目列表</h2><input type="search" id="search" placeholder="搜索全部节目、分类或主播" aria-label="搜索"></div><div id="episode-list"></div></div>
+       <aside class="checkout" id="checkout"></aside>
+      </section>
+    </section>
+    <section id="page" class="subpage" hidden></section>
+    <footer><p>MicroPay · Hardhat 本地测试 ETH · 重启服务后重置订单</p><button class="text-button" id="refresh">刷新账单</button></footer>
+  </main>
+  <div id="player" hidden><div class="wrap bar"><strong></strong><audio controls></audio><button class="text-button" id="stop">关闭</button></div></div>
+  <div id="status" class="toast" role="status"></div>
+  <dialog id="reader"></dialog>
+</body></html>
